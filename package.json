@@ -1,0 +1,11 @@
+{
+  "name": "nightshift-demo-target",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Small public demo repo with safe SonarQube issues for Tech-Debt Night Crew.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}
