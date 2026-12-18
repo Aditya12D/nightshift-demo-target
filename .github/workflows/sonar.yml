@@ -18,6 +18,6 @@ jobs:
           node-version: 22
       - run: npm test
       - name: SonarQube Cloud scan
-        uses: SonarSource/sonarqube-scan-action@40a006c3da98506eb3cddfc337efb99090b435bb # v5.0.0
+        uses: SonarSource/sonarqube-scan-action@0303d6b62e310685c0e34d0b9cde218036885c4d # v5.0.0
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
