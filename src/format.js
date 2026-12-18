@@ -7,3 +7,13 @@ export function parseEffort(effort) {
   const m = effort.match(/^(\d+)min$/);
   return m ? Number(m[1]) : 0;
 }
+
+export function parseDuration(text) {
+  const m = text.match(/(\d+)sec/);
+  return m ? Number(m[1]) : 0;
+}
+
+export function parseWeight(text) {
+  const m = text.match(/(\d+)kg/);
+  return m ? Number(m[1]) : 0;
+}
