@@ -9,11 +9,11 @@ export function parseEffort(effort) {
 }
 
 export function parseDuration(text) {
-  const m = text.match(/(\d+)sec/);
+  const m = text.match(/(\d+)min/);
   return m ? Number(m[1]) : 0;
 }
 
 export function parseWeight(text) {
-  const m = text.match(/(\d+)kg/);
+  const m = text.match(/(\d+)min/);
   return m ? Number(m[1]) : 0;
 }
