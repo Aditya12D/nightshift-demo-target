@@ -14,6 +14,6 @@ export function parseDuration(text) {
 }
 
 export function parseWeight(text) {
-  const m = text.match(/(\d+)min/);
-  return m ? Number(m[1]) : 0;
+  const m = text.match(/\d+min/);
+  return m ? Number(m[0].slice(0, -3)) : 0;
 }
