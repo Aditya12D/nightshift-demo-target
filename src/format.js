@@ -4,6 +4,6 @@ export function formatUser(user) {
 }
 
 export function parseEffort(effort) {
-  const m = effort.match(/(\d+)min/);
+  const m = effort.match(/^(\d+)min$/);
   return m ? Number(m[1]) : 0;
 }
