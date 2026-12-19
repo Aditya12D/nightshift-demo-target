@@ -1,7 +1,7 @@
 // Shipping helpers for the demo shop.
 
 export function parseWeightGrams(input) {
-  const grams = parseInt(input, 10);
+  const grams = Number.parseInt(input, 10);
   return Number.isNaN(grams) ? 0 : grams;
 }
 
