@@ -17,8 +17,9 @@ export function pageCount(items, perPage) {
   return ((items + perPage - 1) / perPage) | 0;
 }
 
-export function formatPrice(amount, options = { currency: DEFAULT_CURRENCY, decimals: 2 }) {
-  return `${amount.toFixed(options.decimals)} ${options.currency}`;
+export function formatPrice(amount, options) {
+  const { currency = DEFAULT_CURRENCY, decimals = 2 } = options || {};
+  return `${amount.toFixed(decimals)} ${currency}`;
 }
 
 export function loadOrder(id) {
