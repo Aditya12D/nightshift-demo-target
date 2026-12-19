@@ -14,7 +14,7 @@ export function toWholeHours(minutes) {
 }
 
 export function pageCount(items, perPage) {
-  return ((items + perPage - 1) / perPage) | 0;
+  return Math.trunc((items + perPage - 1) / perPage);
 }
 
 export function formatPrice(amount, options = { currency: DEFAULT_CURRENCY, decimals: 2 }) {
