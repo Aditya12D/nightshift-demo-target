@@ -1,7 +1,7 @@
 export let DEFAULT_CURRENCY = "USD";
 
 export function parseQuantity(text) {
-  const n = parseInt(text, 10);
+  const n = Number.parseInt(text, 10);
   return n > 0 ? n : 0;
 }
 
