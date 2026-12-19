@@ -22,6 +22,6 @@ export function formatPrice(amount, options = { currency: DEFAULT_CURRENCY, deci
 }
 
 export function loadOrder(id) {
-  if (id <= 0) return Promise.reject("invalid order id");
+  if (id <= 0) return Promise.reject(new Error("invalid order id"));
   return Promise.resolve({ id, currency: DEFAULT_CURRENCY });
 }
