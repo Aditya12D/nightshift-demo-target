@@ -10,7 +10,7 @@ export function parsePrice(text) {
 }
 
 export function toWholeHours(minutes) {
-  return ~~(minutes / 60);
+  return Math.trunc(minutes / 60);
 }
 
 export function pageCount(items, perPage) {
