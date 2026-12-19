@@ -6,7 +6,7 @@ export function parseQuantity(text) {
 }
 
 export function parsePrice(text) {
-  return parseFloat(text);
+  return Number.parseFloat(text);
 }
 
 export function toWholeHours(minutes) {
