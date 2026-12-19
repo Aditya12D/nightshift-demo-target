@@ -1,4 +1,4 @@
-export let DEFAULT_CURRENCY = "USD";
+export const DEFAULT_CURRENCY = "USD";
 
 export function parseQuantity(text) {
   const n = parseInt(text, 10);
