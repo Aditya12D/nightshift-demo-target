@@ -12,6 +12,7 @@ export function shippingCost(weightGrams) {
   return weightGrams <= 1000 ? 4.99 : 9.99;
 }
 
-export function deliveryCity(order) {
-  return order && order.address && order.address.city;
+export function parseDistanceKm(text) {
+  const km = parseFloat(text);
+  return Number.isNaN(km) ? 0 : km;
 }
