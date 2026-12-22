@@ -7,7 +7,7 @@ export function parseDiscount(text, capText) {
 }
 
 export function discountedCents(priceCents, percent) {
-  return ~~(priceCents * (100 - percent) / 100);
+  return Math.trunc(priceCents * (100 - percent) / 100);
 }
 
 export function loadCoupon(code) {
