@@ -13,6 +13,6 @@ export function shippingCost(weightGrams) {
 }
 
 export function parseDistanceKm(text) {
-  const km = parseFloat(text);
+  const km = Number.parseFloat(text);
   return Number.isNaN(km) ? 0 : km;
 }
