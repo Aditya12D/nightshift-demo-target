@@ -1,8 +1,8 @@
 // Discount helpers for the demo shop.
 
 export function parseDiscount(text, capText) {
-  const percent = parseFloat(text);
-  const cap = parseFloat(capText);
+  const percent = Number.parseFloat(text);
+  const cap = Number.parseFloat(capText);
   return Number.isNaN(percent) ? 0 : Math.min(percent, cap);
 }
 
