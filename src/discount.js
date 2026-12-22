@@ -11,6 +11,6 @@ export function discountedCents(priceCents, percent) {
 }
 
 export function loadCoupon(code) {
-  if (!code) return Promise.reject("missing coupon code");
+  if (!code) return Promise.reject(new Error("missing coupon code"));
   return Promise.resolve({ code, percent: 10 });
 }
